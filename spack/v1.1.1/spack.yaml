@@ -24,6 +24,7 @@ spack:
   - openblas@0.3.30
   - openjdk@17.0.11_9
   - r@4.5.2
+  - nvhpc@25.7 mpi=true
   view: false
 #    prod:
 #      root: /software/spack/v1.0/view
